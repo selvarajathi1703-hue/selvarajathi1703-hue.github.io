@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Love Story ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fff0f3;
+  color: #633344;
+  text-align: center;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(135deg,#ffccd5,#fff0f3,#ffc2d1);
+}
+
+.heart {
+  font-size: 65px;
+  animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+h1 {
+  font-size: 42px;
+  margin: 20px;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+button {
+  background: #c9184a;
+  color: white;
+  border: none;
+  padding: 15px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 25px;
+}
+
+section {
+  padding: 65px 22px;
+}
+
+h2 {
+  color: #c9184a;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+
+.letter, .story {
+  max-width: 750px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #d88a9c44;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+footer {
+  padding: 45px 15px;
+  background: #c9184a;
+  color: white;
+}
+
+.hidden {
+  display: none;
+}
+
+@media(max-width:500px) {
+  h1 { font-size: 32px; }
+  .gallery img { height: 160px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="heart">❤️</div>
+  <h1>To My Favourite Person</h1>
+  <p>
+    Every love story is beautiful,<br>
+    but ours is my favourite.
+  </p>
+  <button onclick="openLetter()">
+    Open My Love Letter 💌
+  </button>
+</div>
+
+<section id="letter" class="hidden">
+  <h2>A Letter From My Heart 💗</h2>
+  <div class="letter">
+    <p>
+      My Dear Love,
+      <br><br>
+      You came into my life unexpectedly,
+      but you became one of the most
+      special parts of my life.
+      <br><br>
+      From our first conversation to
+      all the beautiful memories we made,
+      every moment means so much to me.
+      <br><br>
+      We have faced difficult days,
+      but our love has always given us
+      the strength to move forward.
+      <br><br>
+      Thank you for being my happiness,
+      my comfort and my favourite person.
+      <br><br>
+      I don't know what tomorrow holds,
+      but I want to make every tomorrow
+      beautiful with you.
+      <br><br>
+      Forever yours. ❤️
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Our Beautiful Story 📖</h2>
+  <div class="story">
+    <p>
+      Every beautiful story begins in an
+      unexpected way.
+      <br><br>
+      Ours started with a simple message
+      and slowly became something special.
+      <br><br>
+      From strangers to friends,
+      from friends to love,
+      we created memories that will
+      always stay in our hearts.
+      <br><br>
+      Our journey is not perfect,
+      but it is ours. ❤️
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Our Memories 📸</h2>
+  <p>Every picture holds a thousand feelings.</p>
+  <br>
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Our memory 1">
+    <img src="photo2.jpg" alt="Our memory 2">
+    <img src="photo3.jpg" alt="Our memory 3">
+    <img src="photo4.jpg" alt="Our memory 4">
+  </div>
+</section>
+
+<footer>
+  <h2 style="color:white">Forever & Always ❤️</h2>
+  <p>You and me, writing our story together.</p>
+  <p style="margin-top:20px">Made with love 💕</p>
+</footer>
+
+<script>
+function openLetter() {
+  document.getElementById("letter").classList.remove("hidden");
+  document.getElementById("letter").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+</script>
+
+</body>
+</html>
